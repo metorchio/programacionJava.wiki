@@ -7,5 +7,5 @@ Hacer una serie de proyectos en lenguaje de programacion Java, haciendo uso de d
 <br>
 #### Frameworks y versiones:
 * Spring : v2.5.6
-* Maven : v2.2.1
+* Maven : v2.2.1 / v3.5.2
 >>>
