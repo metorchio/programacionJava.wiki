@@ -1,12 +1,3 @@
-Welcome to the programacionJava wiki!
-
-
->>>
-## Objetivo:
-Ejemplos basicos de programacion en Java, con uso de frameworks, Spring y Maven.
-
->>>
-
 
 ## Proyectos:
 ### helloJava
